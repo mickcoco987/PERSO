@@ -20,7 +20,7 @@ window.COTE = {
       "risk": ""
     }
   },
-  "generated_at": "2026-12-05T15:35:29Z",
+  "generated_at": "2026-12-06T15:38:00Z",
   "sources": [
     "ebay"
   ],
@@ -2071,6 +2071,17 @@ window.COTE = {
       "by_variant": {
         "Standard": 109000
       }
+    },
+    {
+      "date": "2026-12-06",
+      "overall": {
+        "avg_price": 109000,
+        "median_price": 109000,
+        "count": 1
+      },
+      "by_variant": {
+        "Standard": 109000
+      }
     }
   ],
   "listings": [
@@ -2087,7 +2098,7 @@ window.COTE = {
       "sale_date": null,
       "posted_at": null,
       "kind": "auction",
-      "scraped_at": "2026-12-05T15:35:25Z",
+      "scraped_at": "2026-12-06T15:37:55Z",
       "id": "1ec9a323d6c9",
       "vin": "WUA1CBF22MN904413",
       "image_url": "https://i.ebayimg.com/images/g/8HgAAeSwut1rEL~h/s-l225.jpg",
