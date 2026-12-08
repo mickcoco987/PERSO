@@ -19,7 +19,7 @@ window.COTE_CATALOG = {
         "class": "neutral"
       },
       "count": 1,
-      "generated_at": "2026-12-08T17:28:43Z"
+      "generated_at": "2026-12-08T18:02:25Z"
     },
     {
       "slug": "ferrari-458",
@@ -42,7 +42,7 @@ window.COTE_CATALOG = {
         "class": "good"
       },
       "count": 267,
-      "generated_at": "2026-12-08T17:29:04Z"
+      "generated_at": "2026-12-08T18:02:45Z"
     },
     {
       "slug": "ferrari-f8",
@@ -63,7 +63,7 @@ window.COTE_CATALOG = {
         "class": "mid"
       },
       "count": 243,
-      "generated_at": "2026-12-08T17:29:29Z"
+      "generated_at": "2026-12-08T18:03:09Z"
     },
     {
       "slug": "lamborghini-huracan",
@@ -88,7 +88,7 @@ window.COTE_CATALOG = {
         "class": "good"
       },
       "count": 305,
-      "generated_at": "2026-12-08T17:30:39Z"
+      "generated_at": "2026-12-08T18:04:01Z"
     },
     {
       "slug": "porsche-911-gt3",
@@ -110,13 +110,13 @@ window.COTE_CATALOG = {
         "class": "good"
       },
       "count": 176,
-      "generated_at": "2026-12-08T17:31:30Z"
+      "generated_at": "2026-12-08T18:04:49Z"
     }
   ],
   "version": {
-    "sha": "0e38866",
-    "sha_full": "0e3886630b3210223d7a18ed120711a9052ae3e2",
+    "sha": "74bfffa",
+    "sha_full": "74bfffaab2758d39e6fdd39c806c276c71ad9e60",
     "branch": "main",
-    "built_at": "2026-12-08T17:31:30Z"
+    "built_at": "2026-12-08T18:04:49Z"
   }
 };
