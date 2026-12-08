@@ -19,7 +19,7 @@
       "risk": ""
     }
   },
-  "generated_at": "2026-12-06T15:38:00Z",
+  "generated_at": "2026-12-08T17:28:43Z",
   "sources": [
     "ebay"
   ],
@@ -38,7 +38,7 @@
       "sale_date": null,
       "posted_at": null,
       "kind": "auction",
-      "scraped_at": "2026-12-06T15:37:55Z",
+      "scraped_at": "2026-12-08T17:28:39Z",
       "id": "1ec9a323d6c9",
       "vin": "WUA1CBF22MN904413",
       "image_url": "https://i.ebayimg.com/images/g/8HgAAeSwut1rEL~h/s-l225.jpg",
