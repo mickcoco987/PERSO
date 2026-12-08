@@ -2,7 +2,7 @@
  *
  * Deux endpoints exposes :
  *
- *   POST /             Relance le workflow "Mise a jour de la cote" (idem
+ *   POST /trigger      Relance le workflow "Mise a jour de la cote" (idem
  *                      bouton "Mettre a jour" du tableau de bord).
  *   POST /add-model    Ajoute un modele a data/custom-models.json puis lance
  *                      le workflow. Le scrape de ce modele intervient au
