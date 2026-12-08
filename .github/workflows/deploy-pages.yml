@@ -1,12 +1,12 @@
 name: Deploy GitHub Pages
 
-# Publie le site (Ferrari tracker + jeu d'anniversaire de Manaaki)
+# Publie le site (cote supercars + jeux)
 # sur GitHub Pages.
 #
 # Apres le premier deploiement, l'URL sera :
-#   - Tracker Ferrari :        https://<user>.github.io/<repo>/
-#   - Jeu de Manaaki :         https://<user>.github.io/<repo>/manaaki-magic/
-#   - Kit imprimable :         https://<user>.github.io/<repo>/manaaki-magic/print/
+#   - Cote supercars :         https://<user>.github.io/<repo>/
+#   - Hub des pages :          https://<user>.github.io/<repo>/main.html
+#   - Jeu de Manaaki :         https://<user>.github.io/<repo>/manaaki-snap/
 #
 # Cote GitHub : Settings -> Pages -> Source : "GitHub Actions"
 
