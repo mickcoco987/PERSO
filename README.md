@@ -154,7 +154,7 @@ défaut, il ouvre la page GitHub Actions du workflow (un clic là-bas suffit
 pour lancer). Pour un vrai déclenchement *depuis* la page, un petit
 **Cloudflare Worker** (`worker/update-cote-worker.js`) sert d'intermédiaire :
 
-1. Crée un jeton GitHub *fine-grained* limité à `mickcoco987/delsoltahiti`
+1. Crée un jeton GitHub *fine-grained* limité à `mickcoco987/PERSO`
    avec la permission **Actions : Read and write**.
 2. Déploie le Worker (tableau de bord Cloudflare → coller le fichier, ou
    `wrangler deploy` depuis `worker/`) et ajoute un **secret** `GH_TOKEN`

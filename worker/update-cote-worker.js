@@ -10,7 +10,7 @@
  *
  * --- DEPLOIEMENT ---
  * 1. Jeton GitHub "fine-grained" (github.com/settings/tokens) :
- *      - Repository : mickcoco987/delsoltahiti
+ *      - Repository : mickcoco987/PERSO
  *      - Permissions : Actions = Read and write, **Contents = Read and write**
  *        (la permission Contents est requise depuis l'ajout de /add-model :
  *         le Worker doit pouvoir editer data/custom-models.json).
@@ -26,7 +26,7 @@
  * /add-model peut ecrire en plus du cooldown (l'edition est leger).
  */
 
-const REPO = "mickcoco987/delsoltahiti";
+const REPO = "mickcoco987/PERSO";
 const WORKFLOW = "update-cote.yml";
 const REF = "main";
 const COOLDOWN_MS = 5 * 60 * 1000;
