@@ -34,10 +34,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Deux jobs separes (schema officiel GitHub Pages) : quand l'envoi de
+  # l'artefact et le deploiement s'enchainaient dans le meme job, le
+  # deploiement cherchait l'artefact moins d'une seconde apres l'envoi et
+  # ne le trouvait pas encore ("No artifacts named github-pages").
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -52,6 +53,13 @@ jobs:
           # On publie tout le repo (sauf .git et .github)
           path: '.'
 
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
