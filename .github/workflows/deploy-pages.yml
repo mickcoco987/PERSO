@@ -6,7 +6,7 @@ name: Deploy GitHub Pages
 # Apres le premier deploiement, l'URL sera :
 #   - Cote supercars :         https://<user>.github.io/<repo>/
 #   - Hub des pages :          https://<user>.github.io/<repo>/main.html
-#   - Jeu de Manaaki :         https://<user>.github.io/<repo>/manaaki-snap/
+#   - Jeu de Manaaki :         https://<user>.github.io/<repo>/jeux/manaaki-snap/
 #
 # Cote GitHub : Settings -> Pages -> Source : "GitHub Actions"
 
