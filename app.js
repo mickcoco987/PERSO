@@ -897,7 +897,9 @@
       btn.textContent = "⏳ Lancement…";
       showUpdateBanner("running",
         "Demande de mise à jour en cours…", actionsHref);
-      fetch(apiBase, { method: "POST" })
+      // "/trigger" et non "/" : sur le Worker, "/" correspond a index.html
+      // (static assets) et Cloudflare repond 405 sans jamais appeler le Worker.
+      fetch(apiBase + "/trigger", { method: "POST" })
         .then(function (r) { return r.json().catch(function () { return {}; }); })
         .then(function (d) {
           if (d && d.ok) {
