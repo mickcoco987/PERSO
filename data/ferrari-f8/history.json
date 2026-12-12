@@ -2400,6 +2400,18 @@
         "Tributo": 529335,
         "Spider": 575415
       }
+    },
+    {
+      "date": "2026-12-12",
+      "overall": {
+        "avg_price": 536644,
+        "median_price": 541294,
+        "count": 241
+      },
+      "by_variant": {
+        "Tributo": 531971,
+        "Spider": 575285
+      }
     }
   ]
 }

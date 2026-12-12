@@ -2828,6 +2828,20 @@
         "Speciale": 1353866,
         "Speciale A": null
       }
+    },
+    {
+      "date": "2026-12-12",
+      "overall": {
+        "avg_price": 497870,
+        "median_price": 399995,
+        "count": 264
+      },
+      "by_variant": {
+        "Italia": 392866,
+        "Spider": 449700,
+        "Speciale": 1358412,
+        "Speciale A": null
+      }
     }
   ]
 }
