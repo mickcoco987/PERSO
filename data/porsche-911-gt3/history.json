@@ -2643,14 +2643,14 @@
     {
       "date": "2026-12-16",
       "overall": {
-        "avg_price": 242760,
-        "median_price": 230542,
-        "count": 166
+        "avg_price": 218484,
+        "median_price": 170117,
+        "count": 165
       },
       "by_variant": {
-        "GT3": 208393,
+        "GT3": 182685,
         "GT3 Touring": 304951,
-        "GT3 RS": 365548
+        "GT3 RS": 363079
       }
     }
   ]

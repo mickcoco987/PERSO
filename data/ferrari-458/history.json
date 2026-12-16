@@ -2874,14 +2874,14 @@
     {
       "date": "2026-12-16",
       "overall": {
-        "avg_price": 495979,
+        "avg_price": 506788,
         "median_price": 399995,
-        "count": 262
+        "count": 244
       },
       "by_variant": {
-        "Italia": 389965,
-        "Spider": 449517,
-        "Speciale": 1349321,
+        "Italia": 390183,
+        "Spider": 449005,
+        "Speciale": 1345281,
         "Speciale A": null
       }
     }

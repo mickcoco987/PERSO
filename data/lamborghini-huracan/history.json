@@ -3252,17 +3252,17 @@
     {
       "date": "2026-12-16",
       "overall": {
-        "avg_price": 339060,
-        "median_price": 320890,
-        "count": 308
+        "avg_price": 340046,
+        "median_price": 325000,
+        "count": 307
       },
       "by_variant": {
-        "LP610-4": 291206,
-        "Spyder": 284165,
-        "Performante": 402975,
-        "EVO": 318667,
-        "STO": 503959,
-        "Tecnica": 373786
+        "LP610-4": 291701,
+        "Spyder": 283849,
+        "Performante": 399546,
+        "EVO": 322231,
+        "STO": 503035,
+        "Tecnica": 369330
       }
     }
   ]

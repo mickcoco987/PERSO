@@ -2440,13 +2440,13 @@
     {
       "date": "2026-12-16",
       "overall": {
-        "avg_price": 535950,
-        "median_price": 539990,
+        "avg_price": 533850,
+        "median_price": 539895,
         "count": 241
       },
       "by_variant": {
-        "Tributo": 531373,
-        "Spider": 575498
+        "Tributo": 529542,
+        "Spider": 572801
       }
     }
   ]
