@@ -20,7 +20,7 @@ window.COTE = {
       "risk": ""
     }
   },
-  "generated_at": "2026-12-16T17:12:31Z",
+  "generated_at": "2026-12-17T12:59:53Z",
   "sources": [
     "ebay"
   ],
@@ -30,31 +30,31 @@ window.COTE = {
   },
   "market": {
     "overall": {
-      "count": 1,
-      "avg_price": 109000,
-      "median_price": 109000,
-      "min_price": 109000,
+      "count": 2,
+      "avg_price": 95950,
+      "median_price": 95950,
+      "min_price": 82900,
       "max_price": 109000,
-      "avg_mileage": 8915
+      "avg_mileage": 29321
     },
     "by_variant": {
       "Standard": {
-        "count": 1,
-        "avg_price": 109000,
-        "median_price": 109000,
-        "min_price": 109000,
+        "count": 2,
+        "avg_price": 95950,
+        "median_price": 95950,
+        "min_price": 82900,
         "max_price": 109000,
-        "avg_mileage": 8915
+        "avg_mileage": 29321
       }
     },
     "by_year": {
       "2021": {
-        "count": 1,
-        "avg_price": 109000,
-        "median_price": 109000,
-        "min_price": 109000,
+        "count": 2,
+        "avg_price": 95950,
+        "median_price": 95950,
+        "min_price": 82900,
         "max_price": 109000,
-        "avg_mileage": 8915
+        "avg_mileage": 29321
       }
     }
   },
@@ -2170,9 +2170,41 @@ window.COTE = {
       "by_variant": {
         "Standard": 109000
       }
+    },
+    {
+      "date": "2026-12-17",
+      "overall": {
+        "avg_price": 95950,
+        "median_price": 95950,
+        "count": 2
+      },
+      "by_variant": {
+        "Standard": 95950
+      }
     }
   ],
   "listings": [
+    {
+      "year": 2021,
+      "variant": "Standard",
+      "price": 82900,
+      "mileage": 49727,
+      "title": "2021 Audi RS 6 Avant AWD",
+      "url": "https://www.ebay.com/itm/840226485961?_skw=Audi+Rs+6&hash=itemc3a166b6c9:g:xiMAAeSwmpJrIt2m",
+      "source": "ebay",
+      "location": "US",
+      "status": "for_sale",
+      "sale_date": null,
+      "posted_at": null,
+      "kind": "auction",
+      "scraped_at": "2026-12-17T12:59:47Z",
+      "id": "1f9933f36617",
+      "vin": "WUA1CBF27MN901250",
+      "image_url": "https://i.ebayimg.com/images/g/xiMAAeSwmpJrIt2m/s-l225.jpg",
+      "clean_title": null,
+      "estimated_value": 88118,
+      "deal_pct": 5.9
+    },
     {
       "year": 2021,
       "variant": "Standard",
@@ -2186,13 +2218,13 @@ window.COTE = {
       "sale_date": null,
       "posted_at": null,
       "kind": "auction",
-      "scraped_at": "2026-12-16T17:12:26Z",
+      "scraped_at": "2026-12-17T12:59:48Z",
       "id": "3ddeeb69cf35",
       "vin": "WUA1CBF22MN904413",
       "image_url": "https://i.ebayimg.com/images/g/6RQAAeSwy-xrGySo/s-l225.jpg",
       "clean_title": null,
-      "estimated_value": 109000,
-      "deal_pct": 0.0
+      "estimated_value": 103782,
+      "deal_pct": -5.0
     }
   ]
 };
