@@ -3280,6 +3280,22 @@
         "STO": 495752,
         "Tecnica": 368515
       }
+    },
+    {
+      "date": "2026-12-18",
+      "overall": {
+        "avg_price": 339496,
+        "median_price": 325056,
+        "count": 298
+      },
+      "by_variant": {
+        "LP610-4": 291891,
+        "Spyder": 287587,
+        "Performante": 399164,
+        "EVO": 319542,
+        "STO": 496459,
+        "Tecnica": 366624
+      }
     }
   ]
 }

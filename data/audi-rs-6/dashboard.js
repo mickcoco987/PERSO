@@ -20,7 +20,7 @@ window.COTE = {
       "risk": ""
     }
   },
-  "generated_at": "2026-12-17T12:59:53Z",
+  "generated_at": "2026-12-18T12:42:13Z",
   "sources": [
     "ebay"
   ],
@@ -30,31 +30,31 @@ window.COTE = {
   },
   "market": {
     "overall": {
-      "count": 2,
-      "avg_price": 95950,
-      "median_price": 95950,
+      "count": 1,
+      "avg_price": 82900,
+      "median_price": 82900,
       "min_price": 82900,
-      "max_price": 109000,
-      "avg_mileage": 29321
+      "max_price": 82900,
+      "avg_mileage": 49727
     },
     "by_variant": {
       "Standard": {
-        "count": 2,
-        "avg_price": 95950,
-        "median_price": 95950,
+        "count": 1,
+        "avg_price": 82900,
+        "median_price": 82900,
         "min_price": 82900,
-        "max_price": 109000,
-        "avg_mileage": 29321
+        "max_price": 82900,
+        "avg_mileage": 49727
       }
     },
     "by_year": {
       "2021": {
-        "count": 2,
-        "avg_price": 95950,
-        "median_price": 95950,
+        "count": 1,
+        "avg_price": 82900,
+        "median_price": 82900,
         "min_price": 82900,
-        "max_price": 109000,
-        "avg_mileage": 29321
+        "max_price": 82900,
+        "avg_mileage": 49727
       }
     }
   },
@@ -2181,6 +2181,17 @@ window.COTE = {
       "by_variant": {
         "Standard": 95950
       }
+    },
+    {
+      "date": "2026-12-18",
+      "overall": {
+        "avg_price": 82900,
+        "median_price": 82900,
+        "count": 1
+      },
+      "by_variant": {
+        "Standard": 82900
+      }
     }
   ],
   "listings": [
@@ -2197,34 +2208,13 @@ window.COTE = {
       "sale_date": null,
       "posted_at": null,
       "kind": "auction",
-      "scraped_at": "2026-12-17T12:59:47Z",
+      "scraped_at": "2026-12-18T12:42:08Z",
       "id": "1f9933f36617",
       "vin": "WUA1CBF27MN901250",
       "image_url": "https://i.ebayimg.com/images/g/xiMAAeSwmpJrIt2m/s-l225.jpg",
       "clean_title": null,
-      "estimated_value": 88118,
-      "deal_pct": 5.9
-    },
-    {
-      "year": 2021,
-      "variant": "Standard",
-      "price": 109000,
-      "mileage": 8915,
-      "title": "2021 Audi RS 6 Avant 4.0 TFSI quattro",
-      "url": "https://www.ebay.com/itm/840210314847?_skw=Audi+Rs+6&hash=itemc3a06ff65f:g:6RQAAeSwy-xrGySo",
-      "source": "ebay",
-      "location": "US",
-      "status": "for_sale",
-      "sale_date": null,
-      "posted_at": null,
-      "kind": "auction",
-      "scraped_at": "2026-12-17T12:59:48Z",
-      "id": "3ddeeb69cf35",
-      "vin": "WUA1CBF22MN904413",
-      "image_url": "https://i.ebayimg.com/images/g/6RQAAeSwy-xrGySo/s-l225.jpg",
-      "clean_title": null,
-      "estimated_value": 103782,
-      "deal_pct": -5.0
+      "estimated_value": 82900,
+      "deal_pct": 0.0
     }
   ]
 };

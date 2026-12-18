@@ -2123,6 +2123,17 @@
       "by_variant": {
         "Standard": 95950
       }
+    },
+    {
+      "date": "2026-12-18",
+      "overall": {
+        "avg_price": 82900,
+        "median_price": 82900,
+        "count": 1
+      },
+      "by_variant": {
+        "Standard": 82900
+      }
     }
   ]
 }
