@@ -20,7 +20,7 @@ window.COTE = {
       "risk": ""
     }
   },
-  "generated_at": "2026-12-25T13:43:31Z",
+  "generated_at": "2026-12-30T14:16:57Z",
   "sources": [
     "ebay"
   ],
@@ -2269,6 +2269,17 @@ window.COTE = {
       "by_variant": {
         "Standard": 109000
       }
+    },
+    {
+      "date": "2026-12-30",
+      "overall": {
+        "avg_price": 109000,
+        "median_price": 109000,
+        "count": 1
+      },
+      "by_variant": {
+        "Standard": 109000
+      }
     }
   ],
   "listings": [
@@ -2278,17 +2289,17 @@ window.COTE = {
       "price": 109000,
       "mileage": 8915,
       "title": "2021 Audi RS 6 Avant 4.0 TFSI quattro",
-      "url": "https://www.ebay.com/itm/840232405462?_skw=Audi+Rs+6&hash=itemc3a1c109d6:g:Ym0AAeSwGYBrJa1L",
+      "url": "https://www.ebay.com/itm/840260220738?_skw=Audi+Rs+6&hash=itemc3a3697742:g:igwAAeSwdT5rNBUV",
       "source": "ebay",
       "location": "US",
       "status": "for_sale",
       "sale_date": null,
       "posted_at": null,
       "kind": "auction",
-      "scraped_at": "2026-12-25T13:43:28Z",
-      "id": "5b5439222b0e",
+      "scraped_at": "2026-12-30T14:16:53Z",
+      "id": "6d5131b5079f",
       "vin": "WUA1CBF22MN904413",
-      "image_url": "https://i.ebayimg.com/images/g/Ym0AAeSwGYBrJa1L/s-l225.jpg",
+      "image_url": "https://i.ebayimg.com/images/g/igwAAeSwdT5rNBUV/s-l225.jpg",
       "clean_title": null,
       "estimated_value": 109000,
       "deal_pct": 0.0
