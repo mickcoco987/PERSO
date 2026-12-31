@@ -2834,6 +2834,19 @@
         "GT3 Touring": 299852,
         "GT3 RS": 372254
       }
+    },
+    {
+      "date": "2026-12-31",
+      "overall": {
+        "avg_price": 315674,
+        "median_price": 275495,
+        "count": 56
+      },
+      "by_variant": {
+        "GT3": 260267,
+        "GT3 Touring": 299940,
+        "GT3 RS": 378030
+      }
     }
   ]
 }
